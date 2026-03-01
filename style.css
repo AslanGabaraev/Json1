@@ -1,0 +1,19 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container
+{
+    display: flex;
+    flex-direction: column;
+    padding: 100 auto;
+    border: 1px solid black;
+    background: rgb(66, 62, 62);
+}
+.container button
+{
+    width: fit-content;
+    padding: 10px;
+}
